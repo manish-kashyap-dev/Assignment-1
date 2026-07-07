@@ -1,0 +1,103 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    padding: 30px;
+    position: relative;    
+    
+}
+#box1{
+    height: 100%;
+    width: 100%;
+    background-color: #fbc70c;
+    border-radius: 20px;
+    overflow: hidden;
+    
+    
+    
+}
+#box2{
+    height: 100%;
+    width: 40%;
+    background-color: #f9e7b4;
+    position: relative;
+    bottom: 100%;
+    left: 60.5%;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    
+}
+#pikachu{
+    height: 78%;
+    position: relative;
+    top:85px;
+    right: 198px;
+    
+
+}
+#menu{
+    height: 35px;
+    position: relative;
+    bottom: 69%;
+    right: 10px;
+}
+#Gemini{
+    height: 150px;
+    position: relative;
+    bottom: 250px;
+    left: 510px;
+
+}
+#png{
+    height: 50px;
+    position: relative;
+    bottom: 120px;
+    left: 30px;
+
+   
+}
+#ball{
+    height: 200px;
+    position: relative;
+    top: 79.5%;
+    right: 150px;
+    opacity: 0.5;
+    
+}
+#poke{
+    letter-spacing: 4px;
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    position: relative;
+    left: 50px;
+    bottom: 20px;
+}
+#kachu{
+        font-size: 100px;
+        font-family: sans-serif;
+        position: relative;
+        left: 50px;
+        bottom: 15px;
+}
+#para{
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: 100;
+    position: relative;
+    left: 60px;
+    bottom: 15px;
+}
+#under{
+    margin-left: 60px;
+    letter-spacing: 4px;
+}
